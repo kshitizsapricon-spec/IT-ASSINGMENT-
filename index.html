@@ -2,176 +2,156 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BPT-109 Assignment-1 Answers</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kshitiz Gupta - 1826046 - Computer Fundamentals Answers</title>
 <style>
-  body { font-family: Arial, Helvetica, sans-serif; line-height: 1.65; color: #202124; max-width: 1000px; margin: 0 auto; padding: 24px; background: #f5f7fb; }
-  .student { text-align: center; font-size: 22px; font-weight: bold; color: #12345a; margin: 0 0 16px; }
-  header { background: #12345a; color: white; padding: 24px; border-radius: 12px; text-align: center; }
-  h1 { margin: 0 0 8px; }
-  h2 { color: #12345a; border-bottom: 2px solid #d7e2f0; padding-bottom: 6px; margin-top: 34px; }
-  h3 { color: #245b8f; margin-bottom: 6px; }
-  .note, .answer { background: white; padding: 18px 22px; margin: 16px 0; border-radius: 10px; box-shadow: 0 2px 8px #0000000c; }
-  table { width: 100%; border-collapse: collapse; margin: 14px 0; background: white; }
-  th, td { border: 1px solid #cbd5e1; padding: 10px; text-align: left; vertical-align: top; }
-  th { background: #e6eef8; }
-  ul, ol { padding-left: 24px; }
-  code { background: #eef2f7; padding: 2px 5px; border-radius: 4px; }
-  @media print { body { background: white; max-width: none; padding: 0; } header, .answer, .note { box-shadow: none; } }
+:root{--bg:#f3f6fb;--card:#fff;--ink:#14213d;--muted:#5a6785;--line:#d5ddec;--accent:#1f4fd8;--accent-soft:#e4ebfd;--on-accent:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1626;--card:#18223a;--ink:#e8edf8;--muted:#9aa8c7;--line:#2c3a5c;--accent:#8fb0ff;--accent-soft:#22305a;--on-accent:#0f1626}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Georgia,"Times New Roman",serif}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 60px}
+header{border-bottom:3px solid var(--accent);padding-bottom:14px;margin-bottom:18px}
+header .name{font:700 1.5rem/1.3 system-ui,sans-serif;margin:0}
+header .roll{font:600 1.05rem system-ui,sans-serif;color:var(--muted);margin:2px 0 0}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px;font-family:system-ui,sans-serif}
+.bar button{font:600 .9rem system-ui,sans-serif;padding:8px 14px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);border-radius:6px;cursor:pointer}
+.bar button:hover{background:var(--accent-soft)}
+.prog{margin-left:auto;font-size:.9rem;color:var(--muted)}
+.meter{height:6px;background:var(--line);border-radius:3px;margin-bottom:18px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:12px}
+details[open]{border-color:var(--accent)}
+summary{list-style:none;cursor:pointer;padding:14px 16px;display:flex;gap:12px;align-items:flex-start;font:600 1.02rem/1.45 system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary .qn{flex:none;background:var(--accent);color:var(--on-accent);border-radius:5px;padding:1px 9px;font-size:.9rem}
+summary .chev{margin-left:auto;flex:none;transition:transform .2s;color:var(--accent)}
+details[open] .chev{transform:rotate(90deg)}
+summary:focus-visible,.bar button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ans{padding:2px 18px 16px 18px;border-top:1px dashed var(--line)}
+.ans h4{font:700 .95rem system-ui,sans-serif;margin:14px 0 4px;color:var(--accent)}
+.ans p{margin:6px 0}
+.ans ol{margin:6px 0;padding-left:22px}
+.ans li{margin:5px 0}
+table{border-collapse:collapse;width:100%;margin-top:8px;font-family:system-ui,sans-serif;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+th{background:var(--accent-soft)}
+kbd{font:600 .9rem ui-monospace,monospace;background:var(--accent-soft);border:1px solid var(--line);border-radius:4px;padding:1px 6px}
+footer{text-align:center;color:var(--muted);font:.85rem system-ui,sans-serif;margin-top:26px}
+@media print{body{background:#fff;color:#000}.bar,.meter{display:none}details{border:0}.ans{display:block}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="student">Mehakdeep Kaur 1826052</div>
+<div class="wrap">
 <header>
-  <h1>BPT-109 Assignment-1</h1>
-  <p>Computer Fundamentals — Answers to Questions 1–8</p>
+<p class="name">NAME - KSHITIZ GUPTA</p>
+<p class="roll">ROLL NO - 1826046</p>
 </header>
-<div class="note">
-  <strong>Note:</strong> These are study-ready answers based on the eight questions listed in the uploaded assignment. Review and personalize them before submission.
+
+<div class="bar">
+<button id="open">Expand all</button>
+<button id="close">Collapse all</button>
+<button onclick="window.print()">Print or save as PDF</button>
+<span class="prog" id="prog">0 of 6 opened</span>
 </div>
+<div class="meter"><i id="meter"></i></div>
 
-<section class="answer">
-<h2>Question 1: Characteristics of a Modern Digital Computer and Five Generations</h2>
-<h3>Four primary characteristics</h3>
+<details>
+<summary><span class="qn">Q1</span>What is a computer? Mention any three places where computers are used.<span class="chev">&#9656;</span></summary>
+<div class="ans">
+<p>A computer is an electronic device that accepts data as input, processes it according to a set of instructions (a program), stores it, and produces useful information as output. It works with speed and accuracy and can perform arithmetic and logical operations on large amounts of data automatically.</p>
+<h4>Three places where computers are used</h4>
 <ol>
-  <li><strong>Speed:</strong> A computer performs millions or billions of operations in a short time.</li>
-  <li><strong>Accuracy:</strong> It produces accurate results when the input data and instructions are correct.</li>
-  <li><strong>Diligence and consistency:</strong> It can repeat tasks for long periods without tiredness or loss of concentration.</li>
-  <li><strong>Storage capacity:</strong> It can store large amounts of data and retrieve them when required.</li>
+<li><b>Education:</b> Schools and colleges use computers for online classes, digital libraries, research, and maintaining student records and results.</li>
+<li><b>Banks:</b> Computers handle account management, ATM operations, online banking, and secure transactions.</li>
+<li><b>Hospitals:</b> Computers store patient records, run diagnostic equipment (such as X-ray and MRI machines), and manage appointments and billing.</li>
 </ol>
-<h3>Hardware technology of the five generations</h3>
-<table>
-<tr><th>Generation</th><th>Approximate period (varies by source)</th><th>Key hardware technology</th><th>Main features / examples</th></tr>
-<tr><td>First</td><td>1940s–mid-1950s</td><td>Vacuum tubes</td><td>Very large, hot, power-hungry machines; machine language was common.</td></tr>
-<tr><td>Second</td><td>Mid-1950s–mid-1960s</td><td>Transistors</td><td>Smaller, more reliable, and more energy-efficient than first-generation computers.</td></tr>
-<tr><td>Third</td><td>Mid-1960s–early 1970s</td><td>Integrated circuits (ICs)</td><td>Several electronic components were placed on a chip, improving reliability and size.</td></tr>
-<tr><td>Fourth</td><td>From the 1970s onward</td><td>Microprocessors using VLSI technology</td><td>CPU functions were integrated onto chips; personal computers became widespread.</td></tr>
-<tr><td>Fifth</td><td>Often described as the 1980s onward / continuing</td><td>ULSI, parallel processing, and AI-oriented hardware</td><td>Focus on artificial intelligence, natural-language processing, and advanced processing. The boundaries are not universally agreed.</td></tr>
-</table>
-</section>
+</div>
+</details>
 
-<section class="answer">
-<h2>Question 2: Flow of Data, Instructions, and Control Signals in a Computer</h2>
-<p>A computer system consists of the Central Processing Unit (CPU), memory, input devices, output devices, and input/output (I/O) interfaces. These parts communicate through buses and control connections.</p>
+<details>
+<summary><span class="qn">Q2</span>Define input and output devices with two examples of each.<span class="chev">&#9656;</span></summary>
+<div class="ans">
+<h4>Input device</h4>
+<p>An input device is a hardware device used to enter data and instructions into a computer. It converts the data given by the user into a form the computer can understand and process.</p>
 <ol>
-  <li><strong>Input:</strong> An input device, such as a keyboard or scanner, supplies data and instructions to the computer through an I/O interface.</li>
-  <li><strong>Storage:</strong> The memory unit stores program instructions, input data, intermediate results, and output waiting to be sent to a device.</li>
-  <li><strong>Fetch:</strong> The CPU's control unit fetches an instruction from memory.</li>
-  <li><strong>Decode:</strong> The control unit interprets the instruction and determines which operation and resources are needed.</li>
-  <li><strong>Execute:</strong> The Arithmetic Logic Unit (ALU) performs arithmetic or logical operations, while registers temporarily hold data and results.</li>
-  <li><strong>Control signals:</strong> The control unit sends signals that coordinate memory reads/writes, ALU operations, and I/O transfers.</li>
-  <li><strong>Output:</strong> The result may be stored in memory or sent through an I/O interface to a monitor, printer, speaker, or another device.</li>
+<li><b>Keyboard:</b> Used to type text, numbers, and commands.</li>
+<li><b>Mouse:</b> A pointing device used to select, click, and move the cursor on the screen.</li>
 </ol>
-<p><strong>Role of each unit:</strong> The CPU processes and controls; memory holds data and instructions; I/O interfaces connect external devices and coordinate transfers. The address bus identifies a location or device, the data bus carries data, and control lines indicate operations such as read and write.</p>
-<p><strong>Example:</strong> When a user adds two numbers, the keyboard sends the numbers through an input interface, memory stores them, the CPU fetches and executes the addition instruction, and the result is stored or displayed on the monitor.</p>
-</section>
-
-<section class="answer">
-<h2>Question 3: Using Scanners and Card Readers for Campus Attendance and Library Checkouts</h2>
-<p>A campus can combine optical scanning devices and electronic card readers to automate attendance and library services.</p>
-<h3>A. Student attendance</h3>
+<h4>Output device</h4>
+<p>An output device is a hardware device that receives processed data from the computer and presents it to the user in a readable or usable form such as text, images, sound, or print.</p>
 <ol>
-  <li>Give each student an ID card containing a printed barcode or an RFID/smart-card chip.</li>
-  <li>At a classroom entrance, a barcode scanner reads the printed code, or an RFID reader detects the card when it is presented or brought within the reader's supported range.</li>
-  <li>The reader sends the student ID, date, time, and location to the campus attendance system.</li>
-  <li>The system checks the student record, course timetable, and attendance rules, then records the entry.</li>
-  <li>Staff can review attendance reports and investigate duplicate, invalid, or missing records.</li>
+<li><b>Monitor:</b> Displays text, images, and videos on the screen.</li>
+<li><b>Printer:</b> Produces a hard copy (printed paper) of documents and images.</li>
 </ol>
-<h3>B. Library checkouts</h3>
+</div>
+</details>
+
+<details>
+<summary><span class="qn">Q3</span>What are impact printers? Name any two types of impact printers.<span class="chev">&#9656;</span></summary>
+<div class="ans">
+<p>Impact printers are printers that print by physically striking an inked ribbon against the paper, so that the characters or dots are pressed onto it. Because they work by impact, they can print on multiple carbon copies at once, but they are noisy and slower than non-impact printers.</p>
+<h4>Two types of impact printers</h4>
 <ol>
-  <li>Each book is assigned a barcode or RFID tag linked to its catalogue record.</li>
-  <li>The student scans or taps their ID card to identify their account.</li>
-  <li>The librarian or self-service station scans the book barcode or reads its RFID tag.</li>
-  <li>The library system verifies that the account can borrow the item and updates its status to “issued” with a due date.</li>
-  <li>When the book is returned, the system records the return and makes the item available again if no other restriction applies.</li>
+<li><b>Dot Matrix Printer:</b> Uses a print head with a matrix of small pins that strike the ribbon to form characters from patterns of dots.</li>
+<li><b>Daisy Wheel Printer:</b> Uses a rotating wheel with fully formed characters on its petals; a hammer strikes the selected character against the ribbon to print it.</li>
 </ol>
-<p><strong>OMR note:</strong> Optical Mark Recognition (OMR) detects filled marks on specially designed forms, such as attendance sheets or multiple-choice answer sheets. It is not the same as barcode scanning.</p>
-<p><strong>Benefits:</strong> Faster processing, fewer manual entry errors, searchable records, and easier reporting.</p>
-<p><strong>Safeguards:</strong> Use secure access controls, protect student data, provide a manual correction process, maintain backups, and have a fallback procedure for device or network failure. A card scan shows that a card was used; by itself, it does not prove the cardholder's identity.</p>
-</section>
+</div>
+</details>
 
-<section class="answer">
-<h2>Question 4: Low-Level Languages vs High-Level Languages</h2>
-<table>
-<tr><th>Basis</th><th>Machine language</th><th>Assembly language</th><th>High-level language</th></tr>
-<tr><td>Form</td><td>Binary instructions (0s and 1s)</td><td>Mnemonic instructions such as <code>MOV</code> or <code>ADD</code></td><td>Readable statements, such as in C, Java, or Python</td></tr>
-<tr><td>Hardware dependence</td><td>Highly dependent on a processor's instruction set</td><td>Highly dependent on the processor's instruction set</td><td>Usually more portable, although some features may depend on a platform</td></tr>
-<tr><td>Translation</td><td>Executed directly by the processor</td><td>Usually translated by an assembler into machine code</td><td>Typically compiled or interpreted, sometimes using both methods</td></tr>
-<tr><td>Execution speed</td><td>Can be very efficient because it is native machine code</td><td>Can be very efficient after assembly</td><td>Depends on the language implementation, compiler/interpreter, and program; compiled high-level code can also be very fast</td></tr>
-<tr><td>Programming complexity</td><td>Very difficult to write, read, and debug</td><td>More readable than machine code but still low-level and detailed</td><td>Generally easier to read, write, maintain, and debug</td></tr>
-<tr><td>Typical uses</td><td>Direct machine-level instructions and specialized low-level work</td><td>Embedded systems, hardware-specific routines, and processor-level control</td><td>Applications, websites, data processing, scientific computing, and automation</td></tr>
-</table>
-<p><strong>Conclusion:</strong> Low-level languages offer close control over hardware but require more detailed programming and are less portable. High-level languages usually improve programmer productivity and portability. Actual performance depends on the implementation and task, not only on the language category.</p>
-</section>
+<details>
+<summary><span class="qn">Q4</span>Explain the basic components of the Windows desktop (Taskbar, Start Menu, Icons, and Recycle Bin).<span class="chev">&#9656;</span></summary>
+<div class="ans">
+<p>The desktop is the main screen that appears after Windows starts. It is the workspace from which a user opens programs, files, and folders. Its basic components are:</p>
+<h4>1. Taskbar</h4>
+<p>The taskbar is the horizontal bar at the bottom of the screen. It contains the Start button, the search box, buttons for pinned and currently open programs, and the notification area (system tray) showing the clock, date, volume, and network status. It lets the user switch quickly between open programs.</p>
+<h4>2. Start Menu</h4>
+<p>The Start Menu opens when the user clicks the Start button on the taskbar. It is the main gateway to the computer, giving access to installed programs, settings, files, and the power options (Shut down, Restart, Sleep).</p>
+<h4>3. Icons</h4>
+<p>Icons are small pictures that represent programs, files, folders, or shortcuts. Double-clicking an icon opens the item it represents. Common desktop icons include This PC, Network, and user folders.</p>
+<h4>4. Recycle Bin</h4>
+<p>The Recycle Bin is a special folder that temporarily stores files and folders deleted by the user. Deleted items can be restored to their original location, or permanently removed by emptying the Recycle Bin to free up disk space.</p>
+</div>
+</details>
 
-<section class="answer">
-<h2>Question 5: Mouse and Trackball vs Graphics Digitizer / Drawing Tablet</h2>
-<table>
-<tr><th>Basis</th><th>Mouse</th><th>Trackball</th><th>Graphics digitizer / drawing tablet</th></tr>
-<tr><td>Movement</td><td>The user moves the device across a surface.</td><td>The device stays in place; the user rotates a ball.</td><td>The user moves a stylus over a tablet surface.</td></tr>
-<tr><td>Coordinate tracking</td><td>Usually reports relative movement of the pointer.</td><td>Usually reports relative movement based on ball rotation.</td><td>Many tablets can map stylus position to absolute tablet coordinates, which can map directly to screen or drawing coordinates.</td></tr>
-<tr><td>Precision</td><td>Good for general pointing and selection.</td><td>Useful for controlled pointing where desk space is limited.</td><td>Often better suited to precise tracing, drafting, and freehand drawing.</td></tr>
-<tr><td>Pressure sensitivity</td><td>Normally not available.</td><td>Normally not available.</td><td>Many styluses support pressure sensitivity; some also detect tilt and rotation.</td></tr>
-<tr><td>CAD use</td><td>Common for menus and general interface work.</td><td>Useful in compact or fixed workspaces.</td><td>Useful for tracing and stylus-based workflows; CAD suitability depends on the software and task.</td></tr>
-<tr><td>Digital art</td><td>Suitable for basic editing but less natural for drawing strokes.</td><td>Not usually the first choice for painting or handwriting.</td><td>Well suited to natural strokes, line control, and pressure-sensitive brushes.</td></tr>
-</table>
-<p><strong>Conclusion:</strong> A mouse and trackball primarily provide pointer control using relative movement. A graphics tablet can provide position-based input and, when supported, pressure-sensitive strokes, making it especially useful for illustration, handwriting, and technical tracing.</p>
-</section>
-
-<section class="answer">
-<h2>Question 6: Plotter vs UHD Monitor and Large-Format Printer for Civil Engineering Blueprints</h2>
-<p><strong>Recommendation:</strong> For producing physical civil-engineering blueprints regularly, a modern large-format printer is generally the more practical primary output device. A high-resolution monitor is valuable for reviewing drawings, but it does not replace a printed plan. A plotter may still be suitable where a particular workflow or specialist drawing requirement justifies it.</p>
-<table>
-<tr><th>Criterion</th><th>Drum / flatbed plotter</th><th>UHD monitor + large-format printer</th></tr>
-<tr><td>Line resolution</td><td>Traditional pen plotters can draw precise continuous vector lines; results depend on the mechanism, pen, and media.</td><td>Modern printers can produce high-resolution line work and fine detail; quality depends on printer resolution, ink/toner, paper, and settings.</td></tr>
-<tr><td>Scalability</td><td>Depends on plotter bed or media handling and model capabilities.</td><td>Large-format printers support specified roll or sheet widths; the monitor can zoom and inspect details without changing the physical drawing scale.</td></tr>
-<tr><td>Workflow</td><td>Specialized drawing output, often for particular technical uses.</td><td>Digital review and editing on screen, followed by printing to the required sheet size and scale.</td></tr>
-<tr><td>Cost</td><td>Purchase, maintenance, pens or other consumables, and service costs vary by model.</td><td>Includes monitor and printer costs, ink/toner, media, maintenance, and electricity. Cost per drawing depends on volume and coverage.</td></tr>
-</table>
-<p><strong>Justification:</strong> A large-format printer is often more versatile for day-to-day blueprint production and integrates well with CAD workflows. Before printing, engineers should verify sheet size, scale, line weights, and legibility. For high-volume production, compare actual purchase price, consumables, service contracts, and cost per printed sheet. There is no universal cost winner without specific models and print volumes.</p>
-</section>
-
-<section class="answer">
-<h2>Question 7: Facial Recognition vs Voice Recognition in Noisy, Public Environments</h2>
-<p>Facial recognition uses image data to compare a face with an enrolled identity template. Voice recognition analyzes vocal characteristics. Both can be affected by environmental conditions, spoofing, privacy concerns, and errors.</p>
-<table>
-<tr><th>Criterion</th><th>Facial recognition</th><th>Voice recognition</th></tr>
-<tr><td>High ambient noise</td><td>Usually less directly affected by sound, provided the camera image is clear.</td><td>Noise, overlapping speech, and microphone quality can reduce accuracy.</td></tr>
-<tr><td>Lighting / visibility</td><td>Poor lighting, glare, camera angle, masks, or occlusion can reduce accuracy.</td><td>Lighting does not directly affect the audio signal.</td></tr>
-<tr><td>Public exposure</td><td>A face may be captured without a person actively speaking, creating privacy and consent concerns.</td><td>Speech may be overheard or recorded; public noise can make use unreliable and expose spoken information.</td></tr>
-<tr><td>Security risks</td><td>Photos, videos, masks, or other presentation attacks may be attempted; liveness checks can help but are not perfect.</td><td>Recorded or synthesized speech may be used in spoofing attempts; replay detection and anti-spoofing can help but are not perfect.</td></tr>
-<tr><td>Reliability</td><td>Depends on camera quality, lighting, pose, algorithm, and population-related performance differences.</td><td>Depends on microphone quality, noise, language, voice changes, illness, and the recognition system.</td></tr>
-</table>
-<p><strong>Assessment:</strong> In a high-noise public environment, facial recognition may be more operationally reliable than voice recognition when camera placement and lighting are good. However, it should not be treated as automatically secure or error-free. Use presentation-attack detection, secure template storage, access logging, a second factor for sensitive access, and a non-biometric alternative. Follow applicable privacy and data-protection requirements, and avoid making biometrics the only access route when reasonable alternatives are needed.</p>
-</section>
-
-<section class="answer">
-<h2>Question 8: Accessible, Hands-Free Workstation for a Visually Impaired User</h2>
-<p>The aim is to let a visually impaired user operate a computer with minimal dependence on sight. The workstation should combine accessible input, spoken output, tactile controls, and assistive software.</p>
-<h3>Proposed components</h3>
-<ul>
-  <li><strong>Voice input:</strong> A quality microphone and speech-recognition software allow the user to dictate text, launch applications, search, and issue supported commands.</li>
-  <li><strong>Screen reader:</strong> Software such as a screen reader announces menus, buttons, text, notifications, and keyboard focus through speech output.</li>
-  <li><strong>Voice response / speech synthesizer:</strong> Clear text-to-speech output reads documents, messages, and on-screen information. Headphones can improve privacy.</li>
-  <li><strong>Tactile keyboard:</strong> A keyboard with raised key markings or tactile home-row indicators supports touch typing. Keyboard shortcuts reduce the need for a mouse.</li>
-  <li><strong>Refreshable Braille display (optional):</strong> Converts screen-reader text into tactile Braille for users who read Braille.</li>
-  <li><strong>Accessible software:</strong> Use applications compatible with screen readers, clear focus order, labelled controls, keyboard navigation, and adjustable speech rate.</li>
-  <li><strong>Ergonomic setup:</strong> Position the microphone and keyboard comfortably, manage cables, and provide simple controls for volume and microphone mute.</li>
-</ul>
-<h3>How it works</h3>
+<details>
+<summary><span class="qn">Q5</span>What is MS Word? Mention any three basic formatting features in MS Word.<span class="chev">&#9656;</span></summary>
+<div class="ans">
+<p>MS Word (Microsoft Word) is a word processing application developed by Microsoft and included in the Microsoft Office suite. It is used to create, edit, format, save, and print text-based documents such as letters, reports, resumes, and assignments.</p>
+<h4>Three basic formatting features</h4>
 <ol>
-  <li>The user speaks a command or dictates text into the microphone.</li>
-  <li>Speech-recognition software converts the speech into a command or text.</li>
-  <li>The computer processes the request and displays the result internally on the screen.</li>
-  <li>The screen reader reads the relevant interface or document aloud through the speech synthesizer.</li>
-  <li>The user navigates using voice commands and keyboard shortcuts, with tactile keys or a Braille display as needed.</li>
+<li><b>Font Formatting:</b> Changing the font style, size, and colour of text, and applying <b>Bold</b>, <i>Italic</i>, and <u>Underline</u>.</li>
+<li><b>Paragraph Alignment:</b> Aligning text to the left, right, centre, or justified, so that the document looks neat and organised.</li>
+<li><b>Bullets and Numbering:</b> Presenting information as bulleted or numbered lists to make points clear and easy to read.</li>
 </ol>
-<p><strong>Accessibility and safety:</strong> Voice control is not fully hands-free in every application and may fail in noisy rooms, so provide keyboard shortcuts and a reliable fallback. Allow the user to choose speech rate and voice, protect private audio, keep software updated, and test the setup with the intended user. Accessibility needs vary, so the final arrangement should be customized with the user's feedback.</p>
-</section>
+</div>
+</details>
 
-<footer class="note">
-  <strong>End of Assignment-1</strong><br>
-  Tip: Open this HTML file in a browser. Use <em>Ctrl + P</em> to print or save it as a PDF.
-</footer>
+<details>
+<summary><span class="qn">Q6</span>Write the shortcut keys in MS Word for Copy, Paste, Save, and Undo.<span class="chev">&#9656;</span></summary>
+<div class="ans">
+<p>Shortcut keys are combinations of keys that perform a task quickly without using the mouse or menus. The shortcut keys are:</p>
+<table>
+<tr><th>Operation</th><th>Shortcut key</th><th>Function</th></tr>
+<tr><td>Copy</td><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>Copies the selected text or object</td></tr>
+<tr><td>Paste</td><td><kbd>Ctrl</kbd> + <kbd>V</kbd></td><td>Inserts the copied or cut content</td></tr>
+<tr><td>Save</td><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>Saves the current document</td></tr>
+<tr><td>Undo</td><td><kbd>Ctrl</kbd> + <kbd>Z</kbd></td><td>Reverses the last action</td></tr>
+</table>
+</div>
+</details>
+
+<footer>Kshitiz Gupta &middot; Roll No 1826046</footer>
+</div>
+<script>
+const ds=[...document.querySelectorAll('details')],seen=new Set();
+function upd(){ds.forEach((d,i)=>{if(d.open)seen.add(i)});
+document.getElementById('prog').textContent=seen.size+' of '+ds.length+' opened';
+document.getElementById('meter').style.width=(seen.size/ds.length*100)+'%'}
+ds.forEach(d=>d.addEventListener('toggle',upd));
+document.getElementById('open').onclick=()=>{ds.forEach(d=>d.open=true);upd()};
+document.getElementById('close').onclick=()=>{ds.forEach(d=>d.open=false);upd()};
+window.addEventListener('beforeprint',()=>ds.forEach(d=>d.open=true));
+</script>
 </body>
 </html>
